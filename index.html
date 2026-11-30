@@ -237,7 +237,7 @@
                 <h2>Overview</h2>
                 <p>Welcome to the Shanios technical documentation. This wiki provides comprehensive information about Shanios's architecture, installation, configuration, and daily use.</p>
 
-                <p>Shanios is an <strong>immutable Linux desktop</strong> built on Arch Linux. The OS core is permanently read-only — nothing running on your machine can modify it, not even root. It always keeps two complete, bootable copies of the OS on disk. You run on one; updates are prepared on the other. When you're ready, reboot into the new one. If anything goes wrong, reboot back. It ships in two editions — <strong>GNOME</strong> and <strong>KDE Plasma</strong> — and works out of the box with no post-install tweaking required.</p>
+                <p>Shanios is an <strong>immutable Linux desktop</strong> built on Arch Linux. The OS core is permanently read-only — nothing running on your machine can modify it, not even root. It always keeps two complete, bootable copies of the OS on disk. You run on one; updates are prepared on the other. When you're ready, reboot into the new one. If anything goes wrong, reboot back. It ships in three editions — <strong>GNOME</strong>, <strong>KDE Plasma</strong> and <strong>Niri</strong> (the AI desktop with Shani Shell) — and works out of the box with no post-install tweaking required.</p>
 
                 <p>Current stable release: see <a href="https://downloads.shani.dev/" target="_blank" rel="noopener noreferrer">downloads.shani.dev</a> for the active GNOME, KDE Plasma and Niri images, versions, sizes, SHA256 sums and GPG signatures.</p>
 
@@ -266,7 +266,7 @@
 
                 <div id="what-is-shanios">
                     <h3>What is Shanios?</h3>
-                    <p>Shanios is an immutable Linux distribution that brings enterprise DevOps practices to desktop computing. Built on Arch Linux with Btrfs filesystem, it provides atomic updates, instant rollback, and system integrity by design. It ships as two editions — <strong>GNOME</strong> and <strong>KDE Plasma</strong> — and works out of the box with no post-install tweaking required.</p>
+                    <p>Shanios is an immutable Linux distribution that brings enterprise DevOps practices to desktop computing. Built on Arch Linux with Btrfs filesystem, it provides atomic updates, instant rollback, and system integrity by design. It ships as three editions — <strong>GNOME</strong>, <strong>KDE Plasma</strong> and <strong>Niri</strong> — and works out of the box with no post-install tweaking required.</p>
 
                     <p>The core pillars of Shanios are:</p>
                     <ul>
@@ -1542,7 +1542,7 @@
                     </div>
 
                     <h5>Linux / macOS — verify SHA256 + GPG</h5>
-                    <pre><code># GNOME edition — substitute the Plasma filename for the KDE edition
+                    <pre><code># GNOME edition — substitute the Plasma or Niri filename for the other editions
 
 # 1. Verify checksum
 sha256sum -c signed_shanios-gnome-YYYY.MM.DD-x86_64.iso.sha256
@@ -1569,7 +1569,7 @@ lsblk
 
 # Write (replace /dev/sdX with your actual USB device, e.g. /dev/sdb)
 sudo dd bs=4M if=signed_shanios-gnome-YYYY.MM.DD-x86_64.iso of=/dev/sdX status=progress oflag=sync</code></pre>
-                    <p>Replace <code>/dev/sdX</code> with your actual USB device. Use the KDE filename for the Plasma edition. Minimum USB size: 8 GB.</p>
+                    <p>Replace <code>/dev/sdX</code> with your actual USB device. Use the Plasma or Niri filename for those editions. Minimum USB size: 8 GB.</p>
 
                     <div class="warning-box" role="alert">
                         <div class="warning-icon"><i class="fas fa-exclamation-triangle"></i></div>
